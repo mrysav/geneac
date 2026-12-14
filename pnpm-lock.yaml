@@ -189,7 +189,7 @@ importers:
         version: 8.1.401
       '@rails/actiontext':
         specifier: ^8.1.401
-        version: 8.1.401(trix@2.1.19)
+        version: 8.1.401(trix@2.1.21)
       '@rails/activestorage':
         specifier: ^8.1.401
         version: 8.1.401
@@ -224,8 +224,8 @@ importers:
         specifier: ^1.108.2
         version: 1.108.2
       trix:
-        specifier: ^2.1.19
-        version: 2.1.19
+        specifier: ^2.1.21
+        version: 2.1.21
     devDependencies:
       eslint:
         specifier: ^10.16.0
@@ -1284,8 +1284,8 @@ packages:
     resolution: {integrity: sha512-r0eojU4bI8MnHr8c5bNo7lJDdI2qXlWWJk6a9EAFG7vbhTjElYhBVS3/miuE0uOuoLdb8Mc/rVfsmm6eo5o9GA==}
     hasBin: true
 
-  trix@2.1.19:
-    resolution: {integrity: sha512-E7RA3EOeUiUwNJlrF5onIOkqCA06xUU6GmHOVxXyMnGMValrDK3Ce7uaMVgiVUOvVt4mzUERAHAzD10mxoLpOg==}
+  trix@2.1.21:
+    resolution: {integrity: sha512-o6HlcQh1xZJ/LRg5+afPvNbIleWhLA50XB+VpnD9IaBLHLABeA4880IUezxe4YZF47Vw52eWDS/fLP0MAMZ1ZA==}
     engines: {node: '>= 18'}
 
   type-check@0.4.0:
@@ -1555,10 +1555,10 @@ snapshots:
 
   '@rails/actioncable@8.1.401': {}
 
-  '@rails/actiontext@8.1.401(trix@2.1.19)':
+  '@rails/actiontext@8.1.401(trix@2.1.21)':
     dependencies:
       '@rails/activestorage': 8.1.401
-      trix: 2.1.19
+      trix: 2.1.21
 
   '@rails/activestorage@8.1.401':
     dependencies:
@@ -2266,7 +2266,7 @@ snapshots:
 
   touch@3.1.1: {}
 
-  trix@2.1.19:
+  trix@2.1.21:
     dependencies:
       dompurify: 3.5.1
 
