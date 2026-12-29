@@ -14,7 +14,7 @@ FactoryBot.define do
     after(:build) do |photo|
       allow(photo).to receive(:add_create_history).and_return(true)
       photo.image.attach(
-        io: Rails.root.join("spec/fixtures/files/image.jpg").open, filename: "image.jpg"
+        io: file_fixture("image.jpg").open, filename: "image.jpg"
       )
     end
 
